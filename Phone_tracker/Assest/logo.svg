@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 64" role="img" aria-labelledby="title">
+  <title id="title">Lost Phone Locator</title>
+  <path fill="#0786f8" d="M37 2C20.4 2 7 15.4 7 32c0 21.3 30 30 30 30s30-8.7 30-30C67 15.4 53.6 2 37 2Z"/>
+  <circle cx="37" cy="29" r="10" fill="#0f172a"/>
+  <text x="82" y="46" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700">Lost Phone</text>
+  <text x="282" y="46" fill="#38bdf8" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700">Locator</text>
+</svg>

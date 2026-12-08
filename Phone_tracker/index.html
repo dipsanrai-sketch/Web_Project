@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Phone Locator</title>
+
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Your CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img class="logo" src="Assest/logo.svg" alt="Lost Phone Locator">
+</header>
+
+<section class="intro">
+    <h1>Save Your Phone Details</h1>
+    <p>Register your device and share its location with permission.</p>
+</section>
+
+<div class="container">
+    <div class="grid">
+
+        <!-- PHONE REGISTRATION -->
+        <div class="card">
+            <h2>📱 Register Your Phone</h2>
+
+            <form id="phoneForm">
+
+                <label>Owner Name</label>
+                <input type="text" id="owner"
+                    placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phoneNumber"
+                    placeholder="Enter your phone number" required>
+
+                <label>Phone Name</label>
+                <input type="text" id="phoneName"
+                    placeholder="Example: My Phone" required>
+
+                <label>Phone Model</label>
+                <input type="text" id="phoneModel"
+                    placeholder="Example: Vivo V29" required>
+
+                <label>Phone Type</label>
+                <select id="phoneType">
+                    <option value="Android">Android</option>
+                    <option value="iPhone">iPhone</option>
+                </select>
+
+                <button type="submit" class="save">
+                    Save Phone Details
+                </button>
+
+            </form>
+
+            <button class="delete" onclick="deleteDetails()">
+                Delete Saved Details
+            </button>
+        </div>
+
+        <!-- SAVED DETAILS -->
+        <div class="card">
+            <h2>📋 Saved Phone Information</h2>
+
+            <div class="details" id="savedDetails">
+                No phone details saved yet.
+            </div>
+
+            <div class="notice">
+                Your information is currently saved only in
+                this browser. It is not uploaded to a cloud
+                database or shared with another device.
+            </div>
+        </div>
+
+        <!-- LOCATION TRACKING -->
+        <div class="card">
+            <h2>📍 Location Sharing</h2>
+
+            <div class="status">
+                Status:
+                <strong id="status">Not Sharing</strong>
+            </div>
+
+            <p>Latitude: <span id="latitude">Not available</span></p>
+            <p>Longitude: <span id="longitude">Not available</span></p>
+            <p>Accuracy: <span id="accuracy">Not available</span></p>
+            <p>Last Update: <span id="updated">Not available</span></p>
+
+            <button class="start" onclick="startTracking()">
+                Start Location Sharing
+            </button>
+
+            <button class="stop" onclick="stopTracking()">
+                Stop Location Sharing
+            </button>
+        </div>
+
+        <!-- MAP -->
+        <div class="card">
+            <h2>🗺️ Phone Location Map</h2>
+            <div id="map"></div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    Lost Phone Locator | Student Project
+</footer>
+
+<!-- Leaflet Map JavaScript -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Your JavaScript File -->
+<script src="script.js"></script>
+
+</body>
+</html>
